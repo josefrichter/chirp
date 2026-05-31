@@ -1,0 +1,14 @@
+# Build artifacts and deps
+/_build/
+/cover/
+/deps/
+/doc/
+/.fetch
+erl_crash.dump
+*.ez
+*.beam
+/config/*.secret.exs
+.elixir_ls/
+
+# The Timeline's on-disk dump (full branch)
+/priv/chirps.dump
