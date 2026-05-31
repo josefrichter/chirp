@@ -12,18 +12,16 @@ defmodule Chirp.MixProject do
   end
 
   def application do
-    # `use Francis` makes Chirp an OTP application; mod: points Mix at it so
-    # `mix run` / `iex -S mix` boot the supervision tree (Registry + Timeline +
-    # Bandit). `mix francis.server` works too.
     [
       extra_applications: [:logger],
-      mod: {Chirp, []}
+      mod: {Chirp.Application, []}
     ]
   end
 
   defp deps do
     [
       {:francis, "~> 0.3"},
+      {:francis_htmx, "~> 0.2"},
       {:bandit, "~> 1.0"},
       {:jason, "~> 1.4"}
     ]
